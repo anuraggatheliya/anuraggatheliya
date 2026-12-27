@@ -36,6 +36,7 @@
 | **FrameVault** | Web App | JS / HTML / CSS / Discovery UI | Visual search & media organization hub with clean gallery UX |
 | **ANU-SRC-FORWARDING-BOT** | Automation Bot | Python / Telethon | Automated Telegram source forwarding & channel workflow sync |
 | **3D Game Props Portfolio** | 3D Art (`AnuFX`) | Maya / Substance 3D / Marmoset / Unity / Unreal | Optimized game-ready assets, bakes, PBR textures & breakdowns |
+| **Copy Anything Skill** | AI / Agent Skill | Markdown / Python / FFmpeg | Universal reference-to-build skill with DNA lock & swap matrix |
 | **OmniSkill Workflows** | AI / Dev Tools | Python / Markdown / Shell | Reusable multi-task routing skills & automation scripts |
 
 ---
@@ -127,7 +128,7 @@
 ## 🔗 Connect with Me
 <p align="center">
   <a href="https://github.com/anuraggatheliya" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a>
-  <a href="mailto:you@example.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a>
+  <a href="mailto:agatheliya20@gmail.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a>
   <a href="https://github.com/anuraggatheliya" target="_blank"><img src="https://img.shields.io/badge/GitHub-%40anuraggatheliya-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
 </p>
 
