@@ -2,13 +2,16 @@
 
   <!-- Animated Typing Header -->
   <a href="https://github.com/anuraggatheliya">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&pause=1200&color=58A6FF&center=true&vCenter=true&repeat=true&width=760&lines=Anurag+Gatheliya+(AnuFX);Game-Ready+3D+Props+(Unity+%26+Unreal);Video+Editing+%26+FFmpeg+Pipelines;Python+%2F+Telethon+Automation+%26+Web+Tools" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&repeat=true&width=480&lines=Anurag+Gatheliya+(AnuFX);3D+Props+(Unity+%26+Unreal);Video+Editing+%26+FFmpeg;Python+%2F+Telethon+Tools" alt="Typing SVG" />
   </a>
 
   <br/>
 
   <!-- Animated Wave Banner -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:2EA043&height=120&section=header&text=AnuFX%20Studio&fontSize=34&fontColor=FFFFFF&animation=twinkling" alt="Header Wave" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:2EA043&height=115&section=header&text=AnuFX%20Studio&fontSize=32&fontColor=FFFFFF&animation=twinkling" alt="Header Wave" />
+
+  <!-- Local Animated SVG Banner -->
+  <img src="https://raw.githubusercontent.com/anuraggatheliya/anuraggatheliya/main/assets/anufx-banner.svg" alt="AnuFX Banner" />
 
   <!-- Badges -->
   <p>
@@ -18,6 +21,7 @@
   </p>
 
 </div>
+
 
 ---
 
