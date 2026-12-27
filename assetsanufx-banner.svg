@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="110" viewBox="0 0 900 110">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="50%" stop-color="#161b22" />
+      <stop offset="100%" stop-color="#0d1117" />
+    </linearGradient>
+    <linearGradient id="sweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0" />
+      <stop offset="50%" stop-color="#2ea043" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect width="900" height="110" rx="12" fill="url(#bg)" stroke="#30363d" />
+  <rect x="0" y="104" width="260" height="4" fill="url(#sweep)">
+    <animate attributeName="x" from="-260" to="900" dur="3.5s" repeatCount="indefinite" />
+  </rect>
+  <text x="36" y="54" fill="#f0f6fc" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700">
+    AnuFX · 3D Props, Video &amp; Automation
+  </text>
+  <text x="36" y="82" fill="#8b949e" font-family="Consolas, monospace" font-size="14">
+    Unity · Unreal · Maya · Substance · FFmpeg · Python
+  </text>
+</svg>
