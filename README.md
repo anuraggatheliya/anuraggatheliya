@@ -42,5 +42,5 @@
 <div align="center">
   <a href="https://github.com/anuraggatheliya" target="_blank"><img src="https://img.shields.io/badge/GitHub-%40anuraggatheliya-18181B?style=for-the-badge&logo=github&logoColor=FAFAFA" alt="GitHub" /></a>
   <a href="mailto:agatheliya20@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Email-agatheliya20%40gmail.com-18181B?style=for-the-badge&logo=gmail&logoColor=60A5FA" alt="Email" /></a>
-  <img src="https://komarev.com/ghpvc/?username=anuraggatheliya&style=for-the-badge&color=3B82F6&label=VIEWS" alt="Profile Views" />
+  <img src="https://github-profile-views-counter.vercel.app/api?username=anuraggatheliya&color=3B82F6&style=for-the-badge" alt="Profile Views" />
 </div>
