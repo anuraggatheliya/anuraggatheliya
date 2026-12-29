@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 130" width="100%" height="100%" role="img" aria-label="AnuFX 3D Horizon Footer">
+  <defs>
+    <linearGradient id="footBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#05070E" stop-opacity="0" />
+      <stop offset="100%" stop-color="#0B1021" />
+    </linearGradient>
+    <linearGradient id="horizon" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F0FF" />
+      <stop offset="50%" stop-color="#A855F7" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="130" rx="14" fill="url(#footBg)" />
+
+  <!-- Perspective 3D Grid Lines -->
+  <line x1="0" y1="70" x2="1200" y2="70" stroke="url(#horizon)" stroke-opacity="0.35" stroke-width="1.5" />
+  <line x1="0" y1="90" x2="1200" y2="90" stroke="#00F0FF" stroke-opacity="0.2" stroke-width="1" />
+  <line x1="0" y1="112" x2="1200" y2="112" stroke="#A855F7" stroke-opacity="0.25" stroke-width="1" />
+
+  <line x1="600" y1="70" x2="150" y2="130" stroke="#00F0FF" stroke-opacity="0.2" stroke-width="1" />
+  <line x1="600" y1="70" x2="380" y2="130" stroke="#00F0FF" stroke-opacity="0.2" stroke-width="1" />
+  <line x1="600" y1="70" x2="600" y2="130" stroke="#A855F7" stroke-opacity="0.3" stroke-width="1.5" />
+  <line x1="600" y1="70" x2="820" y2="130" stroke="#10B981" stroke-opacity="0.2" stroke-width="1" />
+  <line x1="600" y1="70" x2="1050" y2="130" stroke="#10B981" stroke-opacity="0.2" stroke-width="1" />
+
+  <!-- Floating Pulse Orb -->
+  <circle cx="600" cy="46" r="14" fill="#00F0FF" fill-opacity="0.2" stroke="#00F0FF" stroke-width="1.5">
+    <animate attributeName="r" values="12;16;12" dur="3s" repeatCount="indefinite" />
+  </circle>
+  <text x="600" y="51" text-anchor="middle" fill="#F8FAFC" font-family="Consolas, monospace" font-size="11" font-weight="700">3D</text>
+</svg>

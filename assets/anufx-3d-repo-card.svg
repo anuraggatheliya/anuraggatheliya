@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="100%" height="100%" role="img" aria-label="Featured 3D Repo — copy-anything">
+  <defs>
+    <linearGradient id="repoBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14" />
+      <stop offset="60%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#0B1120" />
+    </linearGradient>
+    <linearGradient id="prismGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.2" />
+    </linearGradient>
+    <linearGradient id="barGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F0FF" />
+      <stop offset="50%" stop-color="#A855F7" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="220" rx="18" fill="url(#repoBg)" stroke="#00F0FF" stroke-opacity="0.45" stroke-width="1.5" />
+
+  <!-- Left 3D Floating Octahedron / Crystal -->
+  <g transform="translate(120, 110)">
+    <circle cx="0" cy="0" r="68" fill="none" stroke="#00F0FF" stroke-opacity="0.2" stroke-width="1.5" stroke-dasharray="8 6">
+      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="14s" repeatCount="indefinite" />
+    </circle>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,-7; 0,7; 0,-7" dur="3.6s" repeatCount="indefinite" />
+      <!-- Top pyramid -->
+      <polygon points="0,-52 44,0 0,14" fill="url(#prismGrad)" stroke="#00F0FF" stroke-width="2" />
+      <polygon points="0,-52 -44,0 0,14" fill="#A855F7" fill-opacity="0.22" stroke="#A855F7" stroke-width="2" />
+      <!-- Bottom pyramid -->
+      <polygon points="0,52 44,0 0,14" fill="#10B981" fill-opacity="0.22" stroke="#10B981" stroke-width="2" />
+      <polygon points="0,52 -44,0 0,14" fill="#0F172A" fill-opacity="0.65" stroke="#00F0FF" stroke-width="2" />
+    </g>
+  </g>
+
+  <!-- Right Content -->
+  <text x="240" y="54" fill="#00F0FF" font-family="Consolas, JetBrains Mono, monospace" font-size="13" font-weight="700" letter-spacing="1.5">
+    FEATURED_BUILD // PUBLIC REPOSITORY
+  </text>
+  <text x="240" y="96" fill="#F8FAFC" font-family="Segoe UI, Inter, sans-serif" font-size="34" font-weight="900">
+    copy-anything
+  </text>
+  <text x="240" y="130" fill="#CBD5E1" font-family="Segoe UI, Inter, sans-serif" font-size="17">
+    Universal reference-to-build AI Agent Skill — Style &amp; Architecture DNA lock, swap matrix, and modular rebuilds.
+  </text>
+
+  <!-- Tech Pills -->
+  <g transform="translate(240, 154)">
+    <rect width="126" height="30" rx="6" fill="#0F172A" stroke="#00F0FF" stroke-opacity="0.5" />
+    <text x="16" y="20" fill="#38BDF8" font-family="Consolas, monospace" font-size="13" font-weight="700">AI AGENT SKILL</text>
+
+    <rect x="138" width="90" height="30" rx="6" fill="#0F172A" stroke="#A855F7" stroke-opacity="0.5" />
+    <text x="156" y="20" fill="#C4B5FD" font-family="Consolas, monospace" font-size="13" font-weight="700">PYTHON</text>
+
+    <rect x="240" width="90" height="30" rx="6" fill="#0F172A" stroke="#10B981" stroke-opacity="0.5" />
+    <text x="258" y="20" fill="#6EE7B7" font-family="Consolas, monospace" font-size="13" font-weight="700">FFMPEG</text>
+  </g>
+
+  <!-- Animated Bottom Accent -->
+  <rect x="240" y="202" width="320" height="3" rx="1.5" fill="url(#barGrad)">
+    <animate attributeName="width" values="220;480;220" dur="4.5s" repeatCount="indefinite" />
+  </rect>
+</svg>

@@ -29,9 +29,19 @@
 
 ### 📦 Featured Repository
 
-| Repository | Type | Stack | Overview |
-| :--- | :--- | :--- | :--- |
-| **[copy-anything](https://github.com/anuraggatheliya/copy-anything)** | `AI Agent Skill` | Markdown · Python · FFmpeg | Universal reference-to-build skill with Style & Architecture DNA extraction, swap matrix, and modular rebuilds |
+<div align="center">
+  <a href="https://github.com/anuraggatheliya/copy-anything">
+    <img src="./assets/anufx-3d-repo-card.svg" width="100%" alt="copy-anything 3D Repo Card" />
+  </a>
+</div>
+
+<br/>
+
+<div align="center">
+  <a href="https://github.com/anuraggatheliya/copy-anything">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=anuraggatheliya&repo=copy-anything&theme=cyberpunk&hide_border=true&bg_color=090D18&title_color=00F0FF&icon_color=A855F7&text_color=CBD5E1" alt="copy-anything Pin" />
+  </a>
+</div>
 
 ---
 
@@ -43,7 +53,7 @@
 
 ---
 
-### 📊 Live Telemetry
+### 📊 Live Telemetry & 3D Activity
 
 <div align="center">
   <img src="https://www.gitskins.com/api/section/stats?username=anuraggatheliya&theme=github-dark&mode=dark" width="49%" alt="GitSkins Stats" />
@@ -52,6 +62,10 @@
 
 <div align="center">
   <img src="https://www.gitskins.com/api/section/heatmap?username=anuraggatheliya&theme=github-dark&mode=dark" width="98%" alt="GitSkins Contribution Heatmap" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=anuraggatheliya&theme=react-dark&bg_color=090D18&color=00F0FF&line=A855F7&point=10B981&area=true&hide_border=true" width="98%" alt="Activity Graph" />
 </div>
 
 <div align="center">
@@ -71,3 +85,5 @@
   <a href="https://github.com/anuraggatheliya" target="_blank"><img src="https://img.shields.io/badge/GitHub-%40anuraggatheliya-0B1021?style=for-the-badge&logo=github&logoColor=00F0FF" alt="GitHub" /></a>
   <a href="mailto:agatheliya20@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Email-agatheliya20%40gmail.com-A855F7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </div>
+
+<img src="./assets/anufx-3d-footer.svg" width="100%" alt="AnuFX 3D Horizon Footer" />
